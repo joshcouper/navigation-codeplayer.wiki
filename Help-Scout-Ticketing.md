@@ -25,11 +25,11 @@ When you go to answer a ticket. This is what you'll see:
 
 Again, this should feel a lot like regular email. 
 
-**Replying to tickets** To reply to the ticket click the arrow on the top left of the menu. Whenever you reply to tickets make sure you set the status as [pending](https://cl.ly/0p3w2E154518). For our purposes, pending simply means we have replied to the user but have not heard back. 
+**Replying to tickets:** To reply to the ticket click the arrow on the top left of the menu. Whenever you reply to tickets make sure you set the status as [pending](https://cl.ly/0p3w2E154518). For our purposes, pending simply means we have replied to the user but have not heard back. 
 
-**Internal Note** To add an internal note, click the pencil. End users will never see internal notes. 
+**Internal Note:** To add an internal note, click the pencil. End users will never see internal notes. 
 
-**Assigning Tickets** To assign a ticket to a particular person click the person icon and then click the person you'd like to assign the ticket to. 
+**Assigning Tickets:** To assign a ticket to a particular person click the person icon and then click the person you'd like to assign the ticket to. 
 
 A common way you'll likely use helpscout is add an internal note and assign it to myself or one of the other biz folks. Here's a walkthrough of what that process looks like:
 
