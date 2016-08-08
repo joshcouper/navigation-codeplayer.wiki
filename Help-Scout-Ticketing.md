@@ -25,7 +25,7 @@ When you go to answer a ticket. This is what you'll see:
 
 Again, this should feel a lot like regular email. 
 
-**Replying to tickets:** To reply to the ticket click the arrow on the top left of the menu. Whenever you reply to tickets make sure you set the status as [pending](https://cl.ly/0p3w2E154518). For our purposes, pending simply means we have replied to the user but have not heard back. 
+**Replying to tickets:** To reply to the ticket click [the arrow](https://cl.ly/1B072J3E0100) on the top left of the menu. Whenever you reply to tickets make sure you set the status as [pending](https://cl.ly/0p3w2E154518). For our purposes, pending simply means we have replied to the user but have not heard back. 
 
 **Internal Note:** To add an internal note, click the pencil. End users will never see internal notes. 
 
