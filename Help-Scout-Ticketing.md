@@ -1,6 +1,6 @@
 ## Main Dashboard
 
-When you login to [your dashboard](https://secure.helpscout.net/dashboard/) will see this: 
+When you login to [your dashboard](https://secure.helpscout.net/dashboard/) you will see this: 
 
 ![](http://i.imgur.com/EConhD4.png)
 
